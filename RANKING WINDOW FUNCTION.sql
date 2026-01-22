@@ -121,3 +121,4 @@ from sales_summary
 WHERE DIST_RNK <= 0.40;
 
 
+

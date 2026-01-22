@@ -1,3 +1,6 @@
+
+This is Just For private  use and to learn it.
+
 select * from practice_2;
 rename table `practice(2)`TO `practice_2`;
 select * from retailer_dataset_off;
